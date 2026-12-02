@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+<loc>https://zahrexxs.github.io/Zahrexxs/</loc>
+<lastmod>2026-12-02T08:03:11.085Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://zahrexxs.github.io/Zahrexxs/notes/</loc>
+<lastmod>2026-12-02T08:03:11.085Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://zahrexxs.github.io/Zahrexxs/notes/rapid-pvst-hardening/</loc>
+<lastmod>2026-11-28T00:00:00.000Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://zahrexxs.github.io/Zahrexxs/notes/mpls-mtu-mss-clamping/</loc>
+<lastmod>2026-11-20T00:00:00.000Z</lastmod>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
+</urlset>
